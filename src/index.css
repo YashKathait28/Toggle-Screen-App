@@ -1,0 +1,50 @@
+:root{
+  --bg: #ffffff;
+  --text: #222222;
+  --card: #ffffff;
+  --accent: #4c00b4;
+}
+
+.dark{
+  --bg: #0f0f10;
+  --text: #3e3ed6;
+  --card: #252527;
+  --accent: #8b4cff;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 200ms ease, color 200ms ease;
+}
+
+/* app card */
+.app{
+  max-width: 720px;
+  margin: 4rem auto;
+  padding: 2rem;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 6px 30px rgba(17, 16, 16, 0.12);
+  transition: background 200ms ease;
+}
+
+/* toggle button */
+.theme-toggle{
+  background: var(--accent);
+  color: #eae5e5;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* small demo text */
+p{opacity:0.9; margin-top:1rem}
